@@ -1,1 +1,1 @@
-<img width="1314" alt="Screenshot 2023-10-03 at 23 58 50" src="https://github.com/lbrezgin/test-guru/assets/90979712/19b76a6a-5991-42cb-b9d8-445c1a176113">
+<img width="1295" alt="Screenshot 2023-10-04 at 00 05 26" src="https://github.com/lbrezgin/test-guru/assets/90979712/9b06f58e-c2fd-4a33-9e5c-0c37f6df624f">
